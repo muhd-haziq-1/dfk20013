@@ -1,0 +1,20 @@
+LA1B NOTES — My development environment
+Name / class:Muhammad Haziq Hezzry / DIT2H
+
+1. Software and its purpose
+VS Code                 :Code editor used to create, write, and edit HTML, CSS, and project files
+Live Server (extension) :Local development server that runs the webpage via http:// and automatically reloads it whenever changes are saved
+Browser + DevTools      :Web browser (Chrome/Edge) to view the webpage, with built-in Developer Tools (F12) to inspect elements and test network/CDN loading
+Bootstrap CSS + JS      :Front-end framework providing pre-built styling/layouts (CSS) and interactive components like collapsible boxes (JavaScript)
+Bootstrap Icons         :Separate icon library stylesheet used to display scalable vector icons on the webpage
+
+2. Double-click vs Live Server
+Double-click address    : file:///C:/Users/USER/OneDrive/Desktop/dfk20013/LA1B/index.html
+Live Server address     : http://127.0.0.1:5500/index.html
+Reloads by itself       :Yes
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked :plain text
+Local css/bootstrap.min.css, my page looked   :back to normal
+One good point of a CDN                       :fast delivery from edge server or already cache in user browser
+One good point of a local copy                :work offline and does not depend on external CDN availability
