@@ -1,0 +1,24 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class:Muhammad Haziq Hezzry / DIT2H
+
+Part     | What changed with Bootstrap                                           | Classes that did it
+Buttons  |Styled with solid/outline colors                                       |btn, btn-primary, btn-outline-secondary, btn-success
+Card     |Framed into a neat box with a border                                   |card, shadow-sm, card-img-top, card-body, card-title, card-text, btn, btn-primary
+Table    |Expanded to full width with clean spacing                              |table-responsive, table, table-striped, table-hover
+Grid     |Arranged the 4 items into a responsive layout                          |row, g-3, col-12, col-md-6, col-lg-3, h-100, p-3, border, rounded-3, bg-body-tertiary
+Navbar   |Turned plain links into a full-width blue bar with white text          |navbar, navbar-expand-lg, bg-primary, rounded, container-fluid, navbar-brand, navbar-toggler, navbar-toggler-icon, collapse, navbar-collapse, navbar-nav, nav-item, nav-link, active
+Alert    |Styled as a highlighted yellow warning banner with an icon             |alert, alert-warning, alert-dismissible, fade, show, btn-close
+Modal    |Hid the text by default and turned it into a centered pop-up dialog box|btn, btn-primary, modal, fade, modal-dialog, modal-dialog-centered, modal-content, modal-header, modal-title, fs-5, btn-close, modal-body, modal-footer, btn-secondary
+
+At phone width (375 px):
+- Plain blocks     :Cramped, unstyled, and do not adapt well; wide elements or unformatted text stay rigid and lack proper spacing or mobile navigation
+- Bootstrap blocks :Automatically stack cleanly into a single column (`col-12`), fit the screen width without overflowing, and collapse the navbar links into a hamburger menu (`☰`)
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+-Navbar (collapsing/expanding the mobile hamburger menu), Alert (dismissing/closing the notice with `×`), and Modal (opening and closing the pop-up window)
+
+Which classes made the biggest difference, and why?
+-The responsive grid classes (`row`, `col-12`, `col-md-6`, `col-lg-3`) made the biggest difference because they automatically reorganize the entire page layout across different screen sizes (phone, tablet, and desktop) without writing any custom CSS media queries
+
+One situation where Bootstrap might not be the best choice:
+-When building a website that requires a completely unique, custom artistic design (such as a creative portfolio or brand showcase)
